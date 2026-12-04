@@ -2,6 +2,8 @@
 
 **dTAO Monitor** is a tool for monitoring Bittensor's subnet token prices, providing real-time insights and configurable tracking with optional alert sounds 🔔
 
+![multi-session screenshot](assets/screens/screenshot_2.png)
+
 ## Features
 
 ### Price Monitoring
